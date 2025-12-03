@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Meta tags แบบง่ายสำหรับ SEO -->
+    <meta name="description" content="My Portfolio Page" />
+    <meta name="keywords" content="Portfolio, Web Dev" />
+
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>My Portfolio</h1>
+    </header>
+
+    <main>
+      <!-- 1. About -->
+      <section>
+        <h2>About Me</h2>
+
+        <!-- picture แบบง่าย -->
+        <picture>
+          <source media="(min-width:650px)" srcset="img_pink_flowers.jpg" />
+          <source media="(min-width:465px)" srcset="img_white_flower.jpg" />
+          <img src="img_orange_flowers.jpg" alt="Myphoto" style="width: auto" />
+        </picture>
+
+        <p>สวัสดีครับ ผมนาย ธีระเดช อยู่คง</p>
+      </section>
+
+      <!-- 2. Portfolio -->
+      <section>
+        <h2>Projects</h2>
+
+        <figure>
+          <img src="project1.jpg" width="200" alt="Project 1" />
+          <figcaption>Project 1</figcaption>
+        </figure>
+
+        <figure>
+          <img src="project2.jpg" width="200" alt="Project 2" />
+          <figcaption>Project 2</figcaption>
+        </figure>
+      </section>
+
+      <!-- 3. Skills -->
+      <section>
+        <h2>Skills</h2>
+        <table border="1" cellpadding="5">
+          <tr>
+            <th>Skill</th>
+            <th>Level</th>
+          </tr>
+          <tr>
+            <td>HTML</td>
+            <td>Good</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Good</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- 4. Contact -->
+      <section>
+        <h2>Contact</h2>
+        <p>Email: 67160031@go.buu.ac.th</p>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 My Portfolio</p>
+    </footer>
+  </body>
+</html>
